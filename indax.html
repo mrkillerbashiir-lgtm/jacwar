@@ -1,0 +1,184 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Portfolio</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+</head>
+<body>
+
+    <header class="header">
+        <a href="#" class="logo">Mr.Codka</a>
+
+        <nav class="navbar">
+            <a href="#" class="active">Home</a>
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#Project">Project</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <section class="home">
+        <div class="home-content">
+            <h3>Hello, It's Me</h3>
+            <h1>Mr. Maxamuud</h1>
+            <h3>And I'm a <span class="text"></span></h3>
+
+            <p>
+                I'm a Web Designer with extensive experience for over 3 years.
+                <br>
+                Expertise is in website design, frontend development, and many more...
+            </p>
+
+            <div class="home-sci">
+                <a href="#"><i class='bx bxl-facebook'></i></a>
+                <a href="#"><i class='bx bxl-instagram'></i></a>
+                <a href="#"><i class='bx bxl-whatsapp'></i></a>
+                <a href="#"><i class='bx bxl-tiktok'></i></a>
+            </div>
+
+            <a href="#" class="btn-box">More About Me</a>
+        </div>
+    </section>
+
+    <!-- Typed.js Library -->
+    <script src="https://unpkg.com/typed.js@2.1.0/dist/typed.umd.js"></script>
+
+    <!-- main.js code gudaha HTML -->
+    <script>
+        var typed = new Typed(".text", {
+            strings: [
+                "Frontend Developer",
+                "YouTuber",
+                "Web Developer"
+            ],
+            typeSpeed: 100,
+            backSpeed: 100,
+            backDelay: 1000,
+            loop: true
+        });
+    </script>
+   ```html
+<!-- ABOUT SECTION -->
+<section id="about" class="about">
+    <div class="container">
+        <h2>About Me</h2>
+
+        <p>
+            My web development journey started from Level 1 with a strong passion for technology.
+            I began by learning HTML and CSS to create simple web pages.
+            As my skills improved, I explored JavaScript and modern web design.
+            Every project helped me gain experience and confidence.
+            I enjoy building responsive and user-friendly websites.
+            Creativity and continuous learning drive my success.
+            I focus on clean code and attractive interfaces.
+            My goal is to deliver professional digital solutions.
+            From beginner to advanced developer, I keep improving every day.
+            Today I proudly work as a Web Designer and Frontend Developer.
+        </p>
+    </div>
+</section>
+
+<!-- SKILLS SECTION -->
+<section id="skills" class="skills">
+    <div class="container">
+        <h2>My Skills</h2>
+
+        <div class="skill-box">
+            <h3>HTML</h3>
+            <p>100%</p>
+        </div>
+
+        <div class="skill-box">
+            <h3>CSS (style.css)</h3>
+            <p>95%</p>
+        </div>
+
+        <div class="skill-box">
+            <h3>JavaScript (main.js)</h3>
+            <p>90%</p>
+        </div>
+
+        <div class="skill-box">
+            
+            <h3>Apps Development</h3>
+            <p>85%</p>
+        </div>
+    </div>
+</section>
+
+<!-- PORTFOLIO -->
+<section id="Project" class="Portfolio">
+    <div class="container">
+        <h2>My Projects</h2>
+
+        <div class="project-box">
+            <img src="https://images.unsplash.com/photo-1461749280684-dccba630e2f6" alt="Frontend Development">
+            <h3>Frontend Development</h3>
+        </div>
+
+        <div class="project-box">
+            <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3" alt="UI UX Design">
+            <h3>UI / UX Design</h3>
+        </div>
+
+        <div class="project-box">
+            <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c" alt="Web Application">
+            <h3>Professional Web Application</h3>
+        </div>
+
+        <div class="project-box">
+            <img src="https://images.unsplash.com/photo-1522542550221-31fd19575a2d" alt="Technology Dashboard">
+            <h3>Technology Dashboard</h3>
+        </div>
+
+    </div>
+</section>
+
+<!-- CONTACT SECTION -->
+<section id="contact" class="contact">
+    <div class="container">
+        <h2>Contact Me</h2>
+
+        <form>
+            <input type="text" placeholder="Your Name" required>
+
+            <input type="email" placeholder="Your Email" required>
+
+            <input type="text" placeholder="Subject">
+
+            <textarea rows="6" placeholder="Your Message"></textarea>
+
+            <button type="submit" class="btn-box">
+                Send Message
+            </button>
+        </form>
+    </div>
+</section>
+
+<!-- Typed.js -->
+<script src="https://unpkg.com/typed.js@2.1.0/dist/typed.umd.js"></script>
+
+<script>
+var typed = new Typed(".text", {
+    strings: [
+        "Frontend Developer",
+        "YouTuber",
+        "Web Developer"
+    ],
+    typeSpeed: 100,
+    backSpeed: 100,
+    backDelay: 1000,
+    loop: true
+});
+</script>
+</body>
+</html>
+   
